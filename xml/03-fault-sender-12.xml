@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
+  <soap:Body>
+    <soap:Fault>
+      <soap:Code>
+        <soap:Value>soap:Sender</soap:Value>
+      </soap:Code>
+      <soap:Reason>
+        <soap:Text xml:lang="fr">Numéro d'emprunt inconnu ou invalide</soap:Text>
+      </soap:Reason>
+      <soap:Detail>
+        <bib:erreur xmlns:bib="http://supnum.mr/bib">
+          <code>EMPRUNT_INCONNU</code>
+          <message>Le numéro fourni ne commence pas par E-2026-</message>
+        </bib:erreur>
+      </soap:Detail>
+    </soap:Fault>
+  </soap:Body>
+</soap:Envelope>
